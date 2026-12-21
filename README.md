@@ -4,24 +4,41 @@
 
 ---
 
-### Things I've built
+### Popular projects
 
-| | | |
-|---|---|---|
-| **[Sotto](https://github.com/affromero/Sotto)** | Self-hosted, open source AI language learning. CEFR courses, adaptive listening, and speaking practice built from your notes, work, and interests, with your own agent and keys (BYOK). | [sotto.fm](https://sotto.fm) |
-| **[papernook](https://github.com/affromero/papernook)** | Your papers, annotated and understood, on your own server. Capture from any browser, ink the PDF with Apple Pencil, ask your own AI grounded questions. | [Releases](https://github.com/affromero/papernook/releases/latest) |
-| **[octoview](https://github.com/affromero/octoview)** | Renders the files GitHub won't, inline on blob pages: Gaussian splats, meshes, point clouds, notebooks, EXR. Works on private repos, no upload. 24 formats. | [App Store](https://apps.apple.com/app/id6789632370) |
-| **[Splattie](https://github.com/affromero/splattie)** | Interactive 3D Gaussian Splatting as a web component. Upload a photo, get a 3D head whose eyes follow the cursor. | [splattie.app](https://splattie.app) |
-| **[Sony Pi Camera](https://github.com/affromero/sony-pi-camera)** | Control a Sony α7 III over USB from a Raspberry Pi. Preview the live feed and schedule full-resolution photos from your browser. | [Setup](https://github.com/affromero/sony-pi-camera/blob/main/SETUP.md) |
-| **[Photo2Panning](https://github.com/affromero/Photo2Panning)** | Turn still photos into videos with camera moves, animated text, and sound. Edit locally on Apple Silicon or automate with Python. | [Demos](https://github.com/affromero/Photo2Panning#demos) |
-| **[kin3o](https://github.com/affromero/kin3o)** | AI Lottie generator CLI: describe a motion, get Lottie / dotLottie state machines. | [npm](https://www.npmjs.com/package/@afromero/kin3o) |
-| **[Flight Finder](https://github.com/affromero/flight-finder)** | Natural-language flight search with tracked price-evolution charts. | [flight-finder.org](https://flight-finder.org) |
-| **[PriceToken](https://github.com/affromero/pricetoken)** | Real-time LLM pricing as a REST API, npm package, and Python SDK. | [pricetoken.ai](https://pricetoken.ai) |
-| **[gitpane](https://github.com/affromero/gitpane)** | Multi-repo Git workspace dashboard for the terminal, in Rust. | [crates.io](https://crates.io/crates/gitpane) |
-| **[sidedoor](https://github.com/affromero/sidedoor)** | Reach your self-hosted apps from your phone over LAN / Tailscale. Not a tunnel, not public by default. | [npm](https://www.npmjs.com/package/thesidedoor) |
-| **[klogr](https://github.com/affromero/klogr)** | Structured logger for Python data/ML projects, built on Rich. | [PyPI](https://pypi.org/project/klogr/) |
-| **[groundcheck](https://github.com/affromero/groundcheck)** | Domain-aware citation and grounding verification for AI agents. Zero-dependency TypeScript. | [npm](https://www.npmjs.com/package/groundcheck) |
-| **[PixelCache](https://github.com/affromero/PixelCache)** | Image transfer between NumPy, PyTorch, and Pillow with built-in caching. | [PyPI](https://pypi.org/project/pixelcache/) |
+| Project | What it does | Links |
+| --- | --- | --- |
+| [**Flight Finder**](https://github.com/affromero/flight-finder) | Track prices for flights, hotels and rental cars and get alerts when prices change. | [flight-finder.org](https://flight-finder.org) |
+| [**gitpane**](https://github.com/affromero/gitpane) | Track branches, worktrees and changes across repositories in the terminal or VS Code. | [crates.io](https://crates.io/crates/gitpane) |
+| [**NTIRE 2022 Inpainting**](https://github.com/affromero/NTIRE22_Inpainting) | Compare image inpainting methods with the challenge masks and evaluation tools. | [Evaluation](https://github.com/affromero/NTIRE22_Inpainting#evaluation) |
+| [**Sotto**](https://github.com/affromero/Sotto) | Practice listening and speaking in a new language with lessons based on your notes. | [sotto.fm](https://sotto.fm) |
+| [**kin3o**](https://github.com/affromero/kin3o) | Generate Lottie animations and dotLottie state machines from text in the terminal. | [npm](https://www.npmjs.com/package/@afromero/kin3o) |
+
+### Recent projects
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| [**Sony Pi Camera**](https://github.com/affromero/sony-pi-camera) | Control a Sony α7 III from a Raspberry Pi and schedule photos in a browser. | [Setup](https://github.com/affromero/sony-pi-camera/blob/main/SETUP.md) |
+| [**repo-maintenance**](https://github.com/affromero/repo-maintenance) | Check for unused code and dependencies in Python, TypeScript and Rust projects. | [GitHub Action](https://github.com/affromero/repo-maintenance#readme) |
+| [**papernook**](https://github.com/affromero/papernook) | Save papers from your browser, annotate PDFs and search your own library. | [Releases](https://github.com/affromero/papernook/releases/latest) |
+| [**octoview**](https://github.com/affromero/octoview) | Preview Gaussian splats, meshes, EXR images and notebooks on GitHub and in VS Code. | [App Store](https://apps.apple.com/app/id6789632370) |
+
+### Images and video
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| [**PixelCache**](https://github.com/affromero/PixelCache) | Use hashable images across Pillow, NumPy and PyTorch. Cache images and video clips for training. | [Training guide](https://github.com/affromero/PixelCache#training-and-inference) |
+| [**Photo2Panning**](https://github.com/affromero/Photo2Panning) | Turn photos into videos with camera moves, animated text and sound. | [Demos](https://github.com/affromero/Photo2Panning#demos) |
+| [**Splattie**](https://github.com/affromero/splattie) | Turn a portrait into an interactive 3D head that follows the cursor. | [splattie.app](https://splattie.app) |
+| [**splattie-widget**](https://github.com/affromero/splattie-widget) | Embed interactive 3D Gaussian splats in a web page. | [Web component](https://github.com/affromero/splattie-widget#readme) |
+
+### Developer tools
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| [**klogr**](https://github.com/affromero/klogr) | Add structured logging and progress displays to Python training pipelines. | [PyPI](https://pypi.org/project/klogr/) |
+| [**Sidedoor**](https://github.com/affromero/sidedoor) | Add passkeys, AI providers and background jobs to self-hosted apps. | [npm](https://www.npmjs.com/package/thesidedoor-core) |
+| [**groundcheck**](https://github.com/affromero/groundcheck) | Check citations and flag unreliable sources in AI responses. | [npm](https://www.npmjs.com/package/groundcheck) |
 
 ### Selected research
 
